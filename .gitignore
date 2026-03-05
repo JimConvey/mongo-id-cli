@@ -6,3 +6,6 @@ pnpm-debug.log*
 .DS_Store
 .env
 coverage/
+dist/
+index.js
+*.tsbuildinfo
