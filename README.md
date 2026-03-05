@@ -9,7 +9,8 @@ Small Node.js command-line tool to generate MongoDB `ObjectId` values.
 ## Install
 
 ```bash
-npm install
+yarn
+yarn build
 ```
 
 ## Usage
@@ -17,19 +18,26 @@ npm install
 Generate one ID:
 
 ```bash
-node index.js
+node dist/index.js
 ```
 
 Generate multiple IDs:
 
 ```bash
-node index.js 5
+node dist/index.js 5
 ```
 
 Show help:
 
 ```bash
-node index.js --help
+node dist/index.js --help
+```
+
+Development shortcut (build + run):
+
+```bash
+yarn dev
+yarn dev 5
 ```
 
 ## Optional: use as a command
@@ -37,7 +45,8 @@ node index.js --help
 From this project folder, link it globally:
 
 ```bash
-npm link
+yarn build
+yarn link
 ```
 
 Then run:
@@ -45,4 +54,10 @@ Then run:
 ```bash
 mongo-new-id
 mongo-new-id 3
+```
+
+## Optional: clean build output
+
+```bash
+yarn clean
 ```

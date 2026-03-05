@@ -1,19 +1,19 @@
 #!/usr/bin/env node
 
-const { ObjectId } = require("mongodb");
+import { ObjectId } from "mongodb";
 
-const arg = process.argv[2];
+const arg: string | undefined = process.argv[2];
 
 if (arg === "--help" || arg === "-h") {
-  console.log("Usage: node index.js [count]");
+  console.log("Usage: node dist/index.js [count]");
   console.log("Generates one or more MongoDB ObjectId values.");
   console.log("Examples:");
-  console.log("  node index.js");
-  console.log("  node index.js 5");
+  console.log("  node dist/index.js");
+  console.log("  node dist/index.js 5");
   process.exit(0);
 }
 
-let count = 1;
+let count: number = 1;
 
 if (arg !== undefined) {
   count = Number.parseInt(arg, 10);
@@ -24,6 +24,6 @@ if (arg !== undefined) {
   }
 }
 
-for (let i = 0; i < count; i += 1) {
+for (let i: number = 0; i < count; i += 1) {
   console.log(new ObjectId().toHexString());
 }
